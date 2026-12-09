@@ -5,9 +5,13 @@ go 1.26.0
 require (
 	github.com/gorilla/websocket v1.5.3
 	github.com/hashicorp/yamux v0.1.2
-	github.com/xtaci/smux v1.5.60
+	github.com/xtaci/smux v1.5.63
 	golang.org/x/sys v0.50.0
 	golang.org/x/time v0.16.0
 )
 
-require github.com/pion/transport/v5 v5.1.5 // indirect
+require (
+	github.com/pion/transport/v5 v5.1.6 // indirect
+	github.com/puzpuzpuz/xsync/v4 v4.5.1 // indirect
+	github.com/xtaci/xlib-go v1.0.7 // indirect
+)
